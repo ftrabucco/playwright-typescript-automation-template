@@ -1,5 +1,10 @@
 # Playwright TypeScript Automation Template
 
+[![E2E Tests](https://github.com/ftrabucco/playwright-typescript-automation-template/actions/workflows/e2e.yml/badge.svg)](https://github.com/ftrabucco/playwright-typescript-automation-template/actions/workflows/e2e.yml)
+![Playwright](https://img.shields.io/badge/Playwright-Test-2ead33)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Reusable E2E automation template built with Playwright Test and TypeScript. SauceDemo is used as
 the sample application so this repository can be compared directly with the Java + Playwright
 template.
@@ -85,6 +90,17 @@ Open the HTML report:
 npm run test:report
 ```
 
+## GitHub Actions Reports
+
+The CI workflow uploads the Playwright HTML report as a GitHub Actions artifact after every run.
+
+For manual runs, the report can also be published to GitHub Pages:
+
+1. Open the `E2E Tests` workflow.
+2. Click `Run workflow`.
+3. Set `publish_report` to `true`.
+4. Open the GitHub Pages URL after the workflow finishes.
+
 ## Useful Commands
 
 Run a single spec:
@@ -156,5 +172,6 @@ Java template, this project uses the official Playwright Test runner as the fram
 More detail:
 
 - [Architecture](docs/architecture.md)
+- [Fixtures](docs/fixtures.md)
 - [Test strategy](docs/test-strategy.md)
 - [Java vs TypeScript](docs/java-vs-typescript.md)

@@ -44,6 +44,8 @@ The project extends Playwright's base `test` with reusable fixtures:
 
 This keeps setup type-safe and composable without creating a custom `BaseTest` class.
 
+More detail: [fixtures.md](fixtures.md).
+
 ## Reporting
 
 The default report is Playwright HTML. Traces are retained on failure and can be opened directly from
