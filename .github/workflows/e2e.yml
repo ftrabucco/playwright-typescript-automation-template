@@ -76,7 +76,7 @@ jobs:
 
       - name: Upload Pages artifact
         if: always() && github.event_name == 'workflow_dispatch' && inputs.publish_report
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: playwright-report/
 
